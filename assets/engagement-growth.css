@@ -1,0 +1,62 @@
+/* Contact and article discovery in the shared Ecliptix blue reference system. */
+.growth-engagement .service-scene-note{max-width:310px}
+.growth-engagement .contact-layout{grid-template-columns:1fr 1.25fr;align-items:start;gap:65px;scroll-margin-top:110px}
+.growth-engagement .contact-layout>div>p:not(.eyebrow){margin-top:0}
+.growth-engagement .contact-methods{margin-top:28px}
+.growth-engagement .contact-methods>div{border-color:#dbe4f2;padding:22px 0}
+.growth-engagement .contact-methods h3{color:#244b87;font-size:10px;margin-bottom:12px;letter-spacing:.1em}
+.growth-engagement .contact-methods a{font-size:16px;color:#244b87;line-height:1.7;display:inline-block;min-height:44px;padding-block:7px}
+.growth-engagement .contact-methods a:hover{color:#173867}
+.growth-engagement .contact-methods a+a{display:block;margin-top:0}
+.growth-engagement .contact-methods address{font-size:14px;color:#506079;line-height:1.8}
+.growth-engagement .contact-methods small{font-size:11px;color:#657389;line-height:1.8;display:block;margin-top:12px}
+.growth-engagement .contact-form{border:1px solid #dbe4f2;border-radius:23px;background:white;padding:34px;box-shadow:0 12px 35px #244b870a}
+.growth-engagement .contact-form h3{font-size:28px;line-height:1.25}
+.growth-engagement main .contact-form>p{font-size:13px!important;margin:15px 0 28px;color:#506079}
+.growth-engagement .contact-fields{gap:22px 18px}
+.growth-engagement .contact-fields label{font-size:12px;color:#14213a;gap:8px}
+.growth-engagement .contact-fields input,.growth-engagement .contact-fields select,.growth-engagement .contact-fields textarea{border:1px solid #cbdaf0;background:#f9fbff;border-radius:10px;font:14px/1.6 Manrope,Arial,sans-serif;padding:13px;color:#14213a;min-height:48px}
+.growth-engagement .contact-fields input:focus,.growth-engagement .contact-fields select:focus,.growth-engagement .contact-fields textarea:focus{background:#fff;outline:2px solid #3269bd;outline-offset:2px}
+.growth-engagement .contact-fields textarea{min-height:170px}
+.growth-engagement .contact-fields small{font-size:11px;color:#657389;line-height:1.7}
+.growth-engagement .contact-consent{padding:14px;background:#f1f6ff;border-radius:12px;font-size:11px;line-height:1.8;gap:12px}
+.growth-engagement .contact-consent input{margin:3px 0 0;min-width:20px;min-height:20px}
+.growth-engagement .contact-consent a{color:#244b87}
+.growth-engagement .contact-form .button{border-radius:28px;font-size:14px!important;min-height:48px;padding:13px 22px}
+.growth-engagement main .contact-status{font-size:13px!important;margin-bottom:0}
+.growth-engagement .contact-honeypot{left:0;top:0;width:1px;height:1px;clip-path:inset(50%);opacity:0;pointer-events:none}
+.growth-engagement .insight-feature{gap:55px;align-items:center}
+.growth-engagement .insight-feature>a{display:block;border-radius:20px;overflow:hidden;box-shadow:0 12px 35px #244b8715;border:1px solid #dbe4f2}
+.growth-engagement .insight-feature img{height:360px;transition:transform .5s}
+.growth-engagement .insight-feature>a:hover img{transform:scale(1.025)}
+.growth-engagement .insight-feature h2{font-size:39px;line-height:1.15}
+.growth-engagement .insight-feature p:not(.eyebrow){font-size:15px!important;margin:22px 0}
+.growth-engagement .insight-controls{background:#edf4ff;border:1px solid #dbe4f2;border-radius:20px;padding:24px;gap:16px;grid-template-columns:1.8fr 1fr 1fr auto}
+.growth-engagement .insight-controls label{color:#244b87;font-size:9px;font-weight:800}
+.growth-engagement .insight-controls input,.growth-engagement .insight-controls select{border:1px solid #cbdaf0;background:white;color:#14213a;border-radius:10px;font:13px/1.6 Manrope,Arial,sans-serif;padding:13px 11px;min-height:48px}
+.growth-engagement .insight-controls button{background:#244b87;border:1px solid #244b87;color:white;border-radius:25px;font:600 12px Manrope,Arial,sans-serif;padding:13px 18px;min-height:48px}
+.growth-engagement .insight-controls button:hover{background:#173867}
+.growth-engagement .insight-count{font-size:12px!important;color:#657389;margin-bottom:24px}
+.growth-engagement .article-grid{gap:24px}
+.growth-engagement .insight-card{background:white;border:1px solid #dbe4f2;border-radius:19px;overflow:hidden;padding:0 23px 24px;box-shadow:0 4px 15px #244b8705;display:flex;flex-direction:column;transition:box-shadow .25s}
+.growth-engagement .insight-card:hover{box-shadow:0 12px 30px #244b8712}
+.growth-engagement .insight-card[hidden]{display:none}
+.growth-engagement .insight-card .article-image{margin:0 -23px 0;background:#e9f1fc;flex-shrink:0}
+.growth-engagement .insight-card img{height:210px}
+.growth-engagement .article-meta{color:#244b87;font-size:9px;line-height:1.6;gap:8px;flex-wrap:wrap}
+.growth-engagement .insight-card h3{font-size:23px;line-height:1.3;margin:16px 0}
+.growth-engagement .insight-card h3 a:hover{color:#244b87}
+.growth-engagement .insight-card p{font-size:14px!important;margin:0 0 20px;color:#506079}
+.growth-engagement .insight-card time{font-size:10px;color:#657389;margin:0 0 12px}
+.growth-engagement .insight-card .text-link{font-size:12px!important;min-height:44px;margin-top:auto;padding-block:10px;align-self:start}
+.growth-engagement .insight-empty{background:#edf4ff;border:1px solid #dbe4f2;border-radius:16px;padding:25px;font-size:14px;color:#506079}
+@media(max-width:1000px){.growth-engagement .contact-layout{gap:35px;grid-template-columns:1fr 1.2fr}.growth-engagement .contact-form{padding:26px}.growth-engagement .insight-controls{grid-template-columns:1fr 1fr}.growth-engagement .insight-feature{gap:32px}.growth-engagement .insight-feature h2{font-size:34px}.growth-engagement .article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.growth-engagement .service-scene-note{max-width:260px}.growth-engagement .service-scene-note strong{font-size:10px}.growth-engagement .contact-layout{grid-template-columns:1fr;gap:30px}.growth-engagement .contact-form{padding:25px 20px;border-radius:19px}.growth-engagement .contact-form h3{font-size:26px}.growth-engagement .contact-fields{grid-template-columns:1fr;gap:20px}.growth-engagement .contact-fields .full-width{grid-column:auto}.growth-engagement .contact-fields input,.growth-engagement .contact-fields select,.growth-engagement .contact-fields textarea{font-size:16px}.growth-engagement .contact-methods a{font-size:14px}.growth-engagement .insight-feature{grid-template-columns:1fr;gap:28px}.growth-engagement .insight-feature img{height:250px}.growth-engagement .insight-feature h2{font-size:33px}.growth-engagement .insight-controls{grid-template-columns:1fr;padding:20px;gap:16px}.growth-engagement .insight-controls input,.growth-engagement .insight-controls select{font-size:16px}.growth-engagement .article-grid{grid-template-columns:1fr;gap:20px}.growth-engagement .insight-card{padding:0 22px 24px}.growth-engagement .insight-card .article-image{margin-inline:-22px}.growth-engagement .insight-card img{height:230px}.growth-engagement .insight-card h3{font-size:24px}}
+/* Contact hero only: a separate row protects faces and the handshake. */
+.contact-growth .service-scene{display:flex;flex-direction:column;padding-top:0}
+.contact-growth .service-scene-note{position:relative;top:auto;right:auto;align-self:flex-end;margin:0 0 26px;flex-shrink:0}
+/* The animation rises 10px; 26px separation leaves at least 26px below the note. */
+.contact-growth .service-scene-photo{flex-shrink:0}
+@media(max-width:1000px){.contact-growth .service-scene-note{margin-bottom:24px}}
+@media(max-width:700px){.contact-growth .service-scene{padding-top:0}.contact-growth .service-scene-note{top:auto;right:auto;margin-bottom:22px;max-width:min(260px,100%)}}
+.contact-growth .service-scene-note{order:-1}

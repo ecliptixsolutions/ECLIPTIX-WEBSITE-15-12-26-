@@ -1,0 +1,13 @@
+/* Real service photography, kept separate from existing project imagery. */
+.service-hero-grid{align-items:center}
+.service-photo{margin:28px 0 0;min-width:0}
+.service-photo img{display:block;width:100%;height:260px;object-fit:cover;border-radius:6px;background:#142541}
+.service-photo figcaption{font-size:13px;line-height:1.6;margin-top:10px;color:#536178}
+.service-photo-hero{margin:0}
+.service-photo-hero img{height:490px}
+.service-photo-hero figcaption{color:var(--muted)}
+.service-photo-card{margin:0 0 25px}
+.service-photo-card img{height:220px}
+.service-photo-card figcaption{display:none}
+@media(max-width:1000px){.service-photo-hero img{height:380px}}
+@media(max-width:700px){.service-photo-hero img{height:300px}.service-photo img{max-width:100%}.service-photo:not(.service-photo-hero) img{height:230px}}

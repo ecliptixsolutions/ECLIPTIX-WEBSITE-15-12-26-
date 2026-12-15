@@ -1,0 +1,51 @@
+/* A warmer, more legible type system and the homepage's topic photography. */
+body,input,select,textarea,button{font-family:Manrope,Arial,sans-serif!important}
+h1,h2,h3,.direction-art>span:not(.eyebrow),.type-art>span,.about-manifesto strong,.review-statement strong{font-family:Manrope,Arial,sans-serif!important}
+h1,h2,h3{letter-spacing:-.045em}
+main p:not(.eyebrow),main li{font-size:19px!important;line-height:1.8!important}
+main .article-content p,main .article-content li{font-size:21px!important}
+main .eyebrow{font-size:14px!important}
+.button,.text-link,.nav-cta{font-family:Manrope,Arial,sans-serif!important;font-size:17px!important}
+.navigation.wrap{width:min(1520px,calc(100% - 64px))}
+.navigation #nav-links{font-size:17px!important;gap:6px!important;font-weight:600}
+.navigation .logo{flex-basis:140px}
+.navigation .logo img{width:140px!important}
+.navigation .nav-cta{padding-inline:15px}
+.navigation .nav-cta span{margin-left:8px}
+.button:hover,.button:focus-visible,.nav-cta:hover,.nav-cta:focus-visible{background:#325f9f!important;color:#fff!important}
+.light-button:hover,.light-button:focus-visible{background:#dfe8f7!important;color:#173867!important}
+.expertise .button:hover,.commerce .button:hover{color:#fff!important}
+.contact-form a:hover,.contact-form a:focus-visible,.expertise a:not(.button):hover,.commerce a:not(.button):hover{color:#173867!important}
+.hero-composition{display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:center}
+.hero .hero-composition h1{font-size:clamp(60px,5.6vw,88px);line-height:1.1;min-width:0}
+.topic-photo{margin:30px 0 0;min-width:0}
+.topic-photo img{width:100%;height:280px;object-fit:cover;border-radius:4px}
+.topic-photo figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:12px}
+.hero-photo{margin:35px 0}
+.hero-photo img{height:490px;object-position:center}
+.topic-photo.portfolio-photo img{object-fit:contain;background:#142541}
+.photo-links{margin-top:0}
+.photo-links .topic-photo{margin-bottom:30px}
+.home-technology-photo{max-width:460px;flex:0 1 460px}
+.home-technology-photo .topic-photo{margin-top:0}
+.home-technology-photo img{height:240px}
+.home-technology-photo>p{margin-top:18px}
+.home-insights .topic-photo{margin:0 0 24px}
+.home-insights .topic-photo img{height:210px}
+@media(max-width:1439px){.navigation #nav-links>a{font-size:19px!important}}
+@media(max-width:1000px){
+ .hero{display:flex;flex-direction:column}
+ .hero-composition{display:contents}
+ .hero-top{order:0}.hero .hero-composition h1{order:1;font-size:clamp(54px,8vw,80px)}
+ .hero-bottom{order:2}.hero-photo{order:3;margin:35px 0 0}.hero-index{order:4}
+ .hero-photo img{height:380px}
+}
+@media(max-width:700px){
+ main p:not(.eyebrow),main li{font-size:18px!important}
+ main .article-content p,main .article-content li{font-size:20px!important}
+ .navigation.wrap{width:calc(100% - 40px)}
+ .hero .hero-composition h1{font-size:clamp(42px,10.3vw,68px)}
+ .hero-photo img{height:300px}.topic-photo img{height:250px}
+ .home-technology-photo{max-width:none;margin-top:30px}
+ .home-insights .topic-photo img{height:230px}
+}

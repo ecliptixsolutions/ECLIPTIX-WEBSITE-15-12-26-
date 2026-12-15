@@ -1,0 +1,49 @@
+/* Phone/webview fixes: native assets, explicit surfaces and text-only symbols. */
+html[data-theme] .growth-home header .navigation .logo img{content:normal!important;filter:none!important;clip-path:none!important;background:transparent!important}
+html[data-theme=dark] .growth-home header .navigation .logo img{content:normal!important;filter:none!important}
+html{color-scheme:light}html[data-theme=light]{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
+.growth-home .consultation-orbit{font-family:Arial,sans-serif!important;font-variant-emoji:text;font-size:200px!important;opacity:.07;z-index:0;pointer-events:none}
+.growth-home .consultation-card>:not(.consultation-orbit){position:relative;z-index:1}
+.growth-home :is(.home-button>span,.card-symbol,.partner-points>div>span,.theme-toggle,.stack-button>span){font-family:Arial,sans-serif!important;font-variant-emoji:text}
+.growth-home .solution-filters button{background:#fff!important;color:#244b87!important;border-color:#b8cdef!important}
+.growth-home .solution-filters button.active{background:#244b87!important;color:#fff!important}
+html[data-theme=dark] .growth-home .solution-filters button{background:#203b60!important;color:#edf4ff!important;border-color:#5279a7!important}
+html[data-theme=dark] .growth-home .solution-filters button.active{background:#3269bd!important;color:#fff!important}
+.growth-home .process-step>span,.growth-home .partner-points>div>span{background:#edf4ff!important;color:#244b87!important;border-color:#b8cdef!important}
+html[data-theme=dark] .growth-home .process-step>span,html[data-theme=dark] .growth-home .partner-points>div>span{background:#203b60!important;color:#edf4ff!important;border-color:#5279a7!important}
+html[data-theme=light] .growth-home .stack-card:not(.stack-card-dark),html:not([data-theme]) .growth-home .stack-card:not(.stack-card-dark){background:#eaf1ff!important;color:#14213a!important}
+html[data-theme=light] .growth-home .stack-card:not(.stack-card-dark) :is(h3,h4,p,small){color:#33435d!important}
+html[data-theme=dark] .growth-home .stack-card:not(.stack-card-dark){background:#1c3152!important;color:#edf4ff!important}
+html[data-theme=dark] .growth-home .stack-card :is(h3,h4){color:#edf4ff!important}
+html[data-theme=dark] .growth-home .stack-copy :is(p,small){color:#c3d6f3!important}
+@media(max-width:700px){
+ .stack-card,.reviews-growth .review-stories>article.stack-card{position:relative!important;top:auto!important;transform:none!important;filter:none!important;margin-bottom:24px!important}
+ .growth-home .consultation-orbit{display:none!important}
+ .growth-home .home-button{max-width:100%;white-space:normal;text-align:center}
+ .growth-home footer .footer-top>div:last-child>a{overflow-wrap:anywhere;min-height:44px;padding-block:8px}
+ .growth-home .stack-cards{padding-bottom:0!important}
+}
+/* Select separate real logo assets directly by the active theme. */
+.growth-home header .logo .logo-dark-asset{display:none!important}
+.growth-home header .logo .logo-light-asset{display:block!important}
+html[data-theme=dark] .growth-home header .logo .logo-light-asset{display:none!important}
+html[data-theme=dark] .growth-home header .logo .logo-dark-asset{display:block!important;opacity:1!important;visibility:visible!important}
+/* Official WhatsApp mark, recognisable green floating action button. */
+.growth-home .whatsapp-float{background:#25d366!important;color:#fff;border:3px solid #fff;box-shadow:0 6px 22px #128c7e40}
+.growth-home .whatsapp-float img{width:30px;height:30px;display:block;filter:brightness(0) invert(1)}
+.growth-home .whatsapp-float:hover{background:#128c7e!important}
+@media(max-width:700px){.growth-home .whatsapp-float img{width:26px;height:26px}}
+footer .footer-contact-link{display:flex!important;align-items:flex-start;gap:10px}
+footer .footer-contact-icon{width:18px;height:18px;flex:0 0 18px;margin-top:4px;color:#bcd5ff}
+footer .footer-top h2{display:flex;align-items:center;gap:9px}
+footer .footer-heading-icon{flex:0 0 17px;color:#bcd5ff}
+footer .footer-whatsapp-icon{width:18px;height:18px;flex:0 0 18px;margin-top:4px;filter:brightness(0) invert(1)}
+/* Exclusive FAQ accordion with reversible height motion. */
+.growth-home :is(.faq,.home-faq) details{border-radius:10px;transition:background-color .2s}
+.growth-home :is(.faq,.home-faq) details[open]{background:#edf4ff}
+html[data-theme=dark] .growth-home :is(.faq,.home-faq) details[open]{background:#142c4c}
+.growth-home :is(.faq,.home-faq) .faq-answer{padding:0 16px 22px!important;animation:none!important}
+.growth-home :is(.faq,.home-faq) .faq-answer p{margin:0;padding:0;font-size:15px!important;line-height:1.75!important}
+.growth-home :is(.faq,.home-faq) summary{padding-inline:12px}
+.growth-home :is(.faq,.home-faq) summary b,.growth-home .faq summary:after{transition:transform .25s}
+@media(prefers-reduced-motion:reduce){.growth-home :is(.faq,.home-faq) details,.growth-home :is(.faq,.home-faq) summary b,.growth-home .faq summary:after{transition:none}}

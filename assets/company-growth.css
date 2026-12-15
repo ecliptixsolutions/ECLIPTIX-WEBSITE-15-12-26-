@@ -1,0 +1,53 @@
+/* Portfolio and company pages share the animated blue growth system. */
+.portfolio-growth .service-scene-photo{height:330px;background:#eaf1fc}
+.portfolio-growth .service-scene-photo>img{object-fit:contain;object-position:center}
+.growth-company .portfolio-feature{gap:60px;align-items:center}
+.growth-company .portfolio-feature .feature-image{border-radius:20px;border:1px solid #dbe4f2;box-shadow:0 12px 35px #244b8718;background:#e9f1fc}
+.growth-company .portfolio-feature img{background:#e9f1fc;height:380px;transition:transform .5s}
+.growth-company .portfolio-feature .feature-image:hover img{transform:scale(1.02)}
+.growth-company .portfolio-feature h2{font-size:48px}
+.growth-company .portfolio-notice{font-size:14px!important;max-width:850px;color:#506079}
+.growth-company .portfolio-filters{background:#edf4ff;border:1px solid #dbe4f2;border-radius:20px;padding:24px;margin:30px 0 20px;gap:20px}
+.growth-company .portfolio-filters label{color:#244b87;font-weight:800;font-size:9px;letter-spacing:.08em}
+.growth-company .portfolio-filters select{background:white;color:#14213a;border:1px solid #cbdaf0;border-radius:10px;padding:13px 12px;font:14px Manrope,Arial,sans-serif;min-height:48px}
+.growth-company .portfolio-filters button{background:#244b87;border:1px solid #244b87;color:white;border-radius:25px;padding:13px 20px;font:600 13px Manrope,Arial,sans-serif;min-height:48px}
+.growth-company .portfolio-filters button:hover{background:#173867}
+.growth-company .portfolio-count{font-size:12px!important;color:#657389;margin-bottom:25px}
+.growth-company .portfolio-grid{gap:25px;align-items:stretch}
+.growth-company .portfolio-card{background:#fff;border:1px solid #dbe4f2;border-radius:20px;overflow:hidden;padding:0 25px 25px;box-shadow:0 4px 16px #244b8705;scroll-margin-top:115px}
+.growth-company .portfolio-card:hover{box-shadow:0 12px 30px #244b8712}
+.growth-company .portfolio-card>.preview-link,.growth-company .portfolio-card>.project-brief{margin:0 -25px 24px}
+.growth-company .preview-link{background:#e9f1fc;border-bottom:1px solid #dbe4f2}
+.growth-company .preview-link img{height:320px;background:#e9f1fc;object-fit:contain}
+.growth-company .preview-link>span{background:#ffffffed;color:#244b87;border:1px solid #dbe4f2;border-radius:20px;padding:9px 13px;font-size:9px;box-shadow:0 4px 12px #244b8712}
+.growth-company .project-brief{background:linear-gradient(130deg,#e8f1ff,#f5f8ff);border:0;min-height:220px;color:#14213a;padding:28px}
+.growth-company .project-brief>span:first-child{color:#657389;font-size:9px}
+.growth-company .project-brief strong{font-family:Manrope,Arial,sans-serif;font-size:30px;font-weight:700}
+.growth-company .project-brief>span:last-child{color:#244b87}
+.growth-company .portfolio-meta{color:#244b87;font-size:9px;line-height:1.6;gap:10px;margin:0 0 14px}
+.growth-company .portfolio-card h3{font-size:26px;line-height:1.25}
+.growth-company .portfolio-card p{font-size:14px!important;margin-block:15px}
+.growth-company .portfolio-tags{gap:7px;margin:18px 0;color:#506079}
+.growth-company .portfolio-tags>span{background:#f0f5fc;border:1px solid #dbe4f2;border-radius:7px;padding:4px 8px;font-size:9px}
+.growth-company .portfolio-card .text-link{font-size:12px!important;min-height:44px;padding-top:10px}
+.growth-company .portfolio-empty{padding:28px;border-radius:16px;background:#edf4ff;border:1px solid #dbe4f2;color:#506079}
+.growth-company #project-preview{background:#fff;color:#14213a;border:1px solid #dbe4f2;border-radius:18px;box-shadow:0 20px 70px #0005}
+.growth-company .preview-heading{background:#ffffffed;backdrop-filter:blur(15px);border-bottom:1px solid #dbe4f2;padding:16px 20px}
+.growth-company .preview-heading h2{font-size:20px;line-height:1.4}
+.growth-company .preview-heading button{border-radius:24px;min-height:44px;background:#244b87;font:600 13px Manrope,Arial,sans-serif;padding:10px 18px;flex-shrink:0}
+.growth-company .about-story{gap:40px;border-color:#dbe4f2;margin-bottom:35px}
+.growth-company .about-story p{font-size:16px!important}
+.growth-company .division-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;border:0}
+.growth-company .division-links>a{background:white;border:1px solid #dbe4f2;border-radius:20px;padding:25px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.growth-company .division-links>a:hover{transform:translateY(-4px);box-shadow:0 12px 30px #244b8712}
+.growth-company .discipline-photo{width:calc(100% + 50px);max-width:none;height:230px;object-fit:cover;margin:-25px -25px 25px}
+.growth-company .division-links h3{font-size:28px;margin:18px 0}
+.growth-company .division-links p{font-size:15px!important;color:#506079}
+.growth-company .division-links b{color:#244b87;font-size:12px;display:inline-block;margin-top:20px;min-height:44px;padding-top:10px}
+.growth-company .about-principles{gap:22px}
+.growth-company .about-principles article{background:white;border:1px solid #dbe4f2;border-radius:20px;padding:28px;box-shadow:0 4px 15px #244b8705}
+.growth-company .about-principles article>span{color:#244b87;font-size:9px;font-weight:800}
+.growth-company .about-principles h3{font-size:26px;margin:18px 0}
+.growth-company .about-principles p{font-size:15px!important}
+@media(max-width:1000px){.growth-company .portfolio-feature{gap:35px}.growth-company .portfolio-feature h2{font-size:38px}.growth-company .preview-link img{height:270px}.growth-company .portfolio-card h3{font-size:23px}}
+@media(max-width:700px){.portfolio-growth .service-scene-photo{height:280px}.growth-company .portfolio-feature{grid-template-columns:1fr;gap:28px}.growth-company .portfolio-feature img{height:280px}.growth-company .portfolio-feature h2{font-size:36px}.growth-company .portfolio-filters{padding:20px;gap:16px}.growth-company .portfolio-grid{grid-template-columns:1fr;gap:22px}.growth-company .portfolio-card{padding:0 20px 22px;border-radius:18px}.growth-company .portfolio-card>.preview-link,.growth-company .portfolio-card>.project-brief{margin-inline:-20px}.growth-company .preview-link img{height:260px}.growth-company .project-brief{padding:24px;min-height:190px}.growth-company .project-brief strong{font-size:27px}.growth-company .portfolio-meta{flex-wrap:wrap}.growth-company .preview-heading{gap:12px;padding:12px}.growth-company .preview-heading h2{font-size:16px}.growth-company .preview-heading button{font-size:11px;padding-inline:13px}.growth-company .about-story,.growth-company .division-links,.growth-company .about-principles{grid-template-columns:1fr;gap:20px}.growth-company .division-links>a{padding:24px}.growth-company .discipline-photo{width:calc(100% + 48px);height:220px;margin:-24px -24px 24px}.growth-company .about-principles article{padding:25px}.growth-company .about-principles h3{font-size:25px}}

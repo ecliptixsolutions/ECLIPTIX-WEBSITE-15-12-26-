@@ -1,0 +1,159 @@
+.navigation{padding-right:70px!important;position:relative}
+.theme-toggle{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:42px;height:42px;display:grid;place-items:center;border:1px solid #cbdaf0;border-radius:50%;background:white;color:#244b87;font:24px/1 Arial,sans-serif;cursor:pointer;z-index:3}
+.theme-toggle:hover{background:#e8f1ff}.theme-toggle:focus-visible{outline:3px solid #3269bd;outline-offset:3px}
+@media(max-width:700px){.navigation{padding-right:60px!important}.theme-toggle{right:9px;width:38px;height:38px}.growth-home .navigation .logo img{width:105px!important}.growth-home .menu-toggle{min-width:76px;font-size:12px;gap:6px}}
+html[data-theme=dark]{color-scheme:dark;background:#0b1425}
+html[data-theme=dark] body.growth-home,html[data-theme=dark] .growth-home main{background:#0b1425;color:#edf4ff}
+html[data-theme=dark] .growth-home :is(header,.services-panel,.solution-card,.bento-card,.flow-node,.floating-note,.workflow-window,.platform-logo-card,.article-sidebar,.portfolio-card,.insight-card,.contact-form,.contact-invite,.about-principles article,.division-links>a,.capability-grid article,.industry-list>details,.process-grid>div,.article-related>article,.review-stories>article,.home-button.secondary){background:#14233b!important;color:#edf4ff!important;border-color:#314563!important}
+html[data-theme=dark] .growth-home :is(.launch-hero,.platform-section,.services-section,.partner-section,.contact-section,.expertise,.work,.commerce,.process){background:#0e1b30!important;color:#edf4ff}
+html[data-theme=dark] .growth-home :is(.reference-service-hero,.article-hero):before{background:radial-gradient(ellipse at 10% 0,#244b8766,transparent 70%),#0b1425}
+html[data-theme=dark] .growth-home :is(h1,h2,h3,h4,strong,.navigation #nav-links,.services-dropdown>summary,.home-faq summary,.faq summary,.industry-list summary h3,.platform-logo-card>span,.article-content,.article-content p,.article-content li){color:#edf4ff!important}
+html[data-theme=dark] .growth-home :is(p,dd,small,address,.article-sidebar a,.services-column>a,.contact-fields label){color:#b8c9e3!important}
+html[data-theme=dark] .growth-home :is(em,.section-tag,.eyebrow,.text-link,.home-text-link,.services-category,.contact-email,.contact-phone){color:#8db5ff!important}
+html[data-theme=dark] .growth-home :is(.inline-invite,.measurement-note,.reading-list,.portfolio-filters,.insight-controls,.scope-row,.scope-row>div:nth-child(2),.node-icon,.scene-node,.scene-workflow,.service-scene-note,.pill-label,.hero-icon-pill,.contact-consent){background:#14233b!important;color:#edf4ff!important;border-color:#314563!important}
+html[data-theme=dark] .growth-home .scope-row p{color:#b8c9e3!important}
+html[data-theme=dark] .growth-home :is(input,textarea,select){background:#0b172a!important;color:#edf4ff!important;border-color:#456080!important}
+html[data-theme=dark] .growth-home .platform-set>span{color:#d5e3f8}
+html[data-theme=dark] .theme-toggle{background:#1e3455;color:#dbe9ff;border-color:#456080}
+html[data-theme=dark] .growth-home .navigation #nav-links{background:#14233b!important}
+html[data-theme=dark] .growth-home .services-panel-top{background:#1e3455}
+html[data-theme=dark] .growth-home .stack-card:not(.stack-card-dark){background:#1c3152;color:#edf4ff;border-color:#456080}
+html[data-theme=dark] .growth-home .stack-copy p{color:#c5d5ed!important}
+html[data-theme=dark] .growth-home .stack-copy h4{color:#edf4ff}
+html[data-theme=dark] .growth-home .solution-filters button{background:#14233b;color:#dbe9ff;border-color:#456080}
+html[data-theme=dark] .growth-home .solution-filters button.active{background:#3269bd;color:white}
+/* Separate the page from the footer with a blue edge and a distinct surface. */
+.growth-home footer.wrap{position:relative;background:#10213a;border-top:1px solid #45658d;padding-top:60px;box-shadow:0 -18px 45px #244b870b}
+.growth-home footer.wrap:before{content:"";position:absolute;top:-4px;left:0;right:0;height:4px;background:linear-gradient(90deg,#244b87,#8db5ff 48%,#244b87);pointer-events:none}
+.growth-home footer .footer-top h2{color:#c4d9fa}
+.growth-home footer .footer-top a{color:#e3ecfb}
+.growth-home footer .footer-top a:hover{color:#8db5ff}
+.growth-home footer .footer-bottom{border-top:1px solid #ffffff26;color:#b8c9e3}
+.growth-home footer .footer-bottom a{color:#b8c9e3}
+html[data-theme=dark] .growth-home footer.wrap{background:#152b49;border-top-color:#5279a7;box-shadow:0 -20px 50px #0002}
+html[data-theme=dark] .growth-home footer .footer-top h2{color:#c4d9fa!important}
+html[data-theme=dark] .growth-home footer p,html[data-theme=dark] .growth-home footer small{color:#c3d2e8!important}
+@media(max-width:700px){.growth-home footer.wrap{padding-top:42px}}
+.footer-location{font-style:normal;margin-top:18px;max-width:310px;line-height:1.8}
+.footer-location a{font-size:14px!important;line-height:1.8!important;display:block;overflow-wrap:anywhere}
+.footer-location a:hover{text-decoration:underline;text-underline-offset:4px}
+/* Process labels need explicit contrasting colours in both themes. */
+.growth-home .process-step small{background:#e8f0fc!important;color:#173867!important;border:1px solid #b8cdef;font-weight:600}
+html[data-theme=dark] .growth-home .process-step small{background:#203b60!important;color:#e5efff!important;border-color:#5279a7}
+html[data-theme=dark] .growth-home .process-step>span{background:#14233b;color:#c4dcff;border-color:#5279a7;box-shadow:0 0 0 8px #0b1425}
+/* Site-wide contrast corrections. Explicit surfaces also cover gradient fallbacks. */
+.growth-home .home-button{background-color:#244b87;color:#fff}
+.growth-home .consultation-card,.growth-service .closing>.wrap{background-color:#244b87}
+.growth-home .stack-card-dark{background-color:#0b1425}
+.growth-home .home-faq details[open] summary{color:#244b87}
+.growth-home .hero-portfolio-proof .project-avatar{color:#fff!important}.growth-home .hero-portfolio-proof .avatar-more{color:#244b87!important}
+.growth-home footer small{color:#c3d2e8!important}
+.growth-home .stack-card-heading>span:first-child{color:#506079}
+.growth-home .stack-card-dark .stack-card-heading>span:first-child{color:#c3d2e8}
+.growth-home .reading-list>a span,.growth-home .studio-gallery figcaption>a{color:#244b87}
+.growth-home .direction-art,.growth-home .direction-art>span{color:white}
+html[data-theme=dark] .growth-home :is(.service-number,.window-file,.workflow-caption,.scene-workflow-title,.node-check,.store-bag,.scene-node>b,.solution-card dt,.solution-card>a,.article-metadata,.article-metadata time,.article-sidebar h2,.article-share p,.article-tools>a,.contact-methods a,.measurement-note dt,.reading-list>a,.process-grid>div>span,.about-principles article>span,.division-links b,.portfolio-meta,.portfolio-tags,.article-meta,.article-heading time,.insight-controls label,.portfolio-filters label,.service-photo figcaption,.article-cover figcaption,.faq summary>b,.home-faq summary>b,.home-faq summary>span,.industry-list summary>b){color:#bcd5ff!important}
+html[data-theme=dark] .growth-home .services-panel-top>a,html[data-theme=dark] .growth-home .hero-portfolio-proof>div>a{color:#dce9ff!important}
+html[data-theme=dark] .growth-home .hero-portfolio-proof>div>a>span{color:#bcd5ff}
+html[data-theme=dark] .growth-home .home-button.secondary{background:#14233b!important;color:#edf4ff!important}
+html[data-theme=dark] .growth-home :is(.visual-chip,.scene-photo-label,.stack-tag,.mini-tag,.capability-tags>span,.live-label,.demo-label,.chart-axis,.stack-story-flow>span){background:#203b60!important;color:#e5efff!important;border-color:#5279a7!important}
+html[data-theme=dark] .growth-home .visual-chip>span,html[data-theme=dark] .growth-home .stack-story-flow>b{color:#bcd5ff!important}
+html[data-theme=dark] .growth-home .analytics-visual{background:#14233b!important}
+html[data-theme=dark] .growth-home .partner-image-note{background:#244b87}
+html[data-theme=dark] .growth-home .partner-image-note strong{color:white!important}
+html[data-theme=dark] .growth-home .home-button.white-button,html[data-theme=dark] .growth-home .light-button,html[data-theme=dark] .growth-home .stack-card-dark .stack-button{background:#f0f5ff!important;color:#173867!important}
+html[data-theme=dark] .growth-home .home-button.white-button span,html[data-theme=dark] .growth-home .light-button span{color:#173867!important}
+html[data-theme=dark] .growth-home .contact-status[data-state=error]{color:#ffb9bf!important;border-color:#ffb9bf}
+html[data-theme=dark] .growth-home .contact-status[data-state=success]{color:#a3eac4!important;border-color:#a3eac4}
+html[data-theme=dark] .growth-home input::placeholder,html[data-theme=dark] .growth-home textarea::placeholder{color:#b8c9e3;opacity:1}
+.growth-home .services-column>a:hover,.growth-home .services-column>a:focus-visible{background:#244b87!important;color:white!important}
+html[data-theme=dark] .growth-home .services-column>a:hover,html[data-theme=dark] .growth-home .services-column>a:focus-visible{color:white!important}
+.growth-home .home-button:hover{color:white}.growth-home .home-button.secondary:hover,.growth-home .white-button:hover{color:#173867}
+.growth-home .stack-project-image>span{color:#506079}
+.growth-home .white-button{background:#fff!important;color:#173867!important}
+.growth-home .white-button>span{color:#173867!important;background:#e9f1ff}
+html[data-theme=dark] .growth-home .hero-portfolio-proof .project-avatar{color:#fff!important}
+html[data-theme=dark] .growth-home .hero-portfolio-proof .avatar-more{color:#244b87!important}
+html[data-theme=dark] .growth-home :is(.breadcrumbs,.breadcrumbs a,.breadcrumbs span,.insight-card time,.stack-card-heading>span:first-child,.stack-project-image>span){color:#c3d6f3!important}
+html[data-theme=dark] .growth-home .reading-list>a span,html[data-theme=dark] .growth-home .studio-gallery figcaption>a{color:#bcd5ff!important}
+html[data-theme=dark] .growth-home .portfolio-tags>span{background:#203b60;color:#e5efff!important;border-color:#5279a7}
+.growth-home .stack-card-dark .stack-tag,.reviews-growth .stack-card-dark .stack-tag{background:#203b60!important;color:#e5efff!important;border-color:#5279a7!important}
+.growth-home .work .division-links b{color:#244b87}
+html[data-theme=dark] .growth-home .work .division-links b{color:#bcd5ff}
+.growth-home .type-art>span{color:#fff}
+html[data-theme=dark] .growth-home .home-button.secondary>span{background:#203b60;color:#e5efff}
+.growth-home .stack-copy small{color:#506079}
+.growth-home .stack-card-dark .stack-project-image>span,.growth-home .stack-card-dark .stack-copy small{color:#c3d6f3}
+.growth-home .type-art small{color:#dce9ff}
+.growth-home .stack-card-dark .stack-story-flow>b{color:#bcd5ff}
+html[data-theme=dark] .growth-home .service-hero-caption,html[data-theme=dark] .growth-home .service-hero-caption span,html[data-theme=dark] .growth-home .project-brief>span{color:#c3d6f3!important}
+html[data-theme=dark] .growth-home .article-content a,html[data-theme=dark] .growth-home .service-motion-control>span,html[data-theme=dark] .growth-home .home-project h3>span{color:#bcd5ff!important}
+html[data-theme=dark] .growth-home .partner-points>div>span{background:#203b60;color:#e5efff;border-color:#5279a7}
+.growth-home .stack-story-visual>small{color:#506079}
+.growth-home .stack-card-dark .stack-story-visual>small{color:#c3d6f3}
+html[data-theme=dark] .growth-home h3>span{color:#bcd5ff!important}
+/* Hover and focus retain explicit foreground/background pairs. */
+html[data-theme=dark] .growth-home .home-button.secondary:hover{background:#203b60!important;color:#edf4ff!important}
+html[data-theme=dark] .growth-home .text-link:hover,html[data-theme=dark] .growth-home .home-text-link:hover{color:#dce9ff!important}
+html[data-theme=dark] .growth-home .analytics-head{color:#bcd5ff}
+html[data-theme=dark] .growth-home .service-scene-note>span,html[data-theme=dark] .growth-home .industry-list summary>span{color:#dce9ff;background:#203b60}
+html[data-theme=dark] .growth-home .contact-consent a{color:#c4dcff!important}
+html[data-theme=dark] .growth-home .industry-list h5{color:#bcd5ff!important}
+.legacy-theme-page main{background:#fafcff;color:#14213a}
+.legacy-theme-page main :is(h1,h2,h3,h4,strong,dt){color:#14213a!important}
+.legacy-theme-page main :is(p,li,dd,small){color:#506079!important}
+.legacy-theme-page main a{color:#244b87!important}
+.legacy-theme-page main a[class*=bg-]{background:#244b87!important;color:#fff!important}
+.legacy-theme-page main a[class*=bg-]:hover{background:#173867!important;color:#fff!important}
+html[data-theme=dark] .legacy-theme-page main{background:#0b1425;color:#edf4ff}
+html[data-theme=dark] .legacy-theme-page main :is(h1,h2,h3,h4,strong,dt){color:#edf4ff!important}
+html[data-theme=dark] .legacy-theme-page main :is(p,li,dd,small){color:#c3d2e8!important}
+html[data-theme=dark] .legacy-theme-page main a{color:#bcd5ff!important}
+html[data-theme=dark] .legacy-theme-page main a[class*=bg-]{color:white!important}
+/* Explicit header control colours prevent dark text disappearing on navy. */
+.growth-home .menu-toggle{background:#f5f8ff!important;color:#173867!important;border:1px solid #cbdaf0!important;box-shadow:none;font-weight:600;line-height:1.5}
+.growth-home .menu-toggle span{color:inherit!important}
+html[data-theme=dark] .growth-home .menu-toggle{background:#203b60!important;color:#edf4ff!important;border-color:#5279a7!important}
+html[data-theme=dark] .growth-home .menu-toggle:hover{background:#2a4d7b!important;color:white!important}
+.growth-home .menu-toggle:focus-visible{outline:2px solid #8db5ff;outline-offset:3px}
+html[data-theme=dark] .growth-home .nav-cta,html[data-theme=dark] .growth-home .nav-cta span{color:white!important}
+html[data-theme=dark] .growth-home .theme-toggle{background:#203b60;color:#edf4ff;border-color:#5279a7}
+@media(max-width:1439px){.growth-home .menu-toggle{min-width:92px;min-height:44px;display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 13px;border-radius:25px}.growth-home .menu-toggle span{margin:0}}
+@media(max-width:359px){.growth-home .menu-toggle{min-width:76px;gap:7px;padding-inline:10px}}
+/* Transparent dark-letter logo for the light header; original logo for dark mode. */
+html:not([data-theme=dark]) .growth-home .navigation .logo{background:transparent!important;border-radius:0;box-shadow:none}
+html:not([data-theme=dark]) .growth-home .navigation .logo img{content:url('/assets/ecliptix-solutions-logo-light.png')}
+html[data-theme=dark] .growth-home .navigation .logo{background:#0b1425!important}
+/* Clean header branding: the transparent logo sits directly on either surface. */
+html[data-theme=dark] .growth-home .navigation .logo{background:transparent!important;border-radius:0!important;box-shadow:none!important}
+html[data-theme=dark] .growth-home .navigation .logo img{content:normal;filter:none;opacity:1}
+.growth-home .navigation .logo{padding:4px 8px!important;display:flex;align-items:center;justify-content:center}
+.growth-home .navigation .logo img{width:150px!important;height:auto;object-fit:contain}
+@media(max-width:700px){.growth-home .navigation .logo{padding:4px!important}.growth-home .navigation .logo img{width:120px!important}}
+@media(max-width:359px){.growth-home .navigation .logo img{width:105px!important}}
+/* One truly transparent wordmark source in both themes; no backing pill. */
+html[data-theme] .growth-home header .navigation .logo{background:none!important;background-color:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;position:relative;padding-bottom:12px!important}
+html[data-theme] .growth-home header .navigation .logo img{content:url('/assets/ecliptix-solutions-logo-light.png')!important;clip-path:inset(0 0 24% 0);filter:none!important}
+html[data-theme=dark] .growth-home header .navigation .logo img{filter:brightness(0) invert(1)!important}
+html[data-theme] .growth-home header .navigation .logo:after{content:'SOLUTIONS';position:absolute;left:50%;bottom:8px;transform:translateX(-29%);font:800 9px/1 Manrope,Arial,sans-serif;letter-spacing:2px;color:#0b1425}
+html[data-theme=dark] .growth-home header .navigation .logo:after{color:#fff}
+@media(max-width:700px){html[data-theme] .growth-home header .navigation .logo:after{font-size:8px;letter-spacing:1.5px;bottom:8px}}
+/* Resolution-independent wordmarks: one clean Solutions line, no raster remnants. */
+html[data-theme] .growth-home header .navigation .logo{padding:3px 6px!important}
+html[data-theme] .growth-home header .navigation .logo:after{content:none!important;display:none!important}
+html[data-theme] .growth-home header .navigation .logo img{content:url('/assets/ecliptix-wordmark-light.svg')!important;clip-path:none!important;filter:none!important;width:155px!important;height:auto;aspect-ratio:520/150}
+html[data-theme=dark] .growth-home header .navigation .logo img{content:url('/assets/ecliptix-wordmark-dark.svg')!important;filter:none!important}
+@media(max-width:700px){html[data-theme] .growth-home header .navigation .logo img{width:120px!important}}
+@media(max-width:359px){html[data-theme] .growth-home header .navigation .logo img{width:105px!important}}
+/* Home uses the existing navigation rhythm and blue active state. */
+.growth-home .navigation #nav-links>a[aria-current=page]{color:#244b87;font-weight:500!important}
+html[data-theme=dark] .growth-home .navigation #nav-links>a[aria-current=page]{color:#bcd5ff}
+.growth-home .navigation #nav-links>a{white-space:nowrap}
+
+/* One navigation row: no special spacing or type treatment for Home. */
+.growth-home .navigation #nav-links>a,.growth-home .navigation .services-dropdown>summary{font-family:Inter,Arial,sans-serif!important;font-size:15px!important;font-weight:500!important;line-height:1.5!important;letter-spacing:0!important;text-transform:none}
+@media(min-width:1440px){
+ .growth-home .navigation #nav-links{display:flex!important;align-items:center;justify-content:center;gap:26px!important}
+ .growth-home .navigation #nav-links>.services-dropdown{margin:0}
+ .growth-home .navigation #nav-links>.nav-cta{margin-left:0}
+}

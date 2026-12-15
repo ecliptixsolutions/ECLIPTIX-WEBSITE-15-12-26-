@@ -1,0 +1,57 @@
+/* Homepage hero details and two rows of real brand marks. */
+.hero-story h1{font-size:clamp(52px,4.9vw,72px);line-height:1.1;letter-spacing:-.06em}
+.hero-headline-row{display:flex;align-items:center;gap:13px;font-size:.86em;white-space:nowrap;margin:5px 0 10px}
+.hero-icon-pill{display:inline-flex;align-items:center;padding:8px 9px;background:#fff;border:1px solid #dbe4f2;border-radius:50px;box-shadow:0 4px 12px #244b8712;gap:0;flex-shrink:0;vertical-align:middle}
+.hero-icon-pill>span{width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:#edf4ff;border:2px solid white;margin-left:-3px}
+.hero-icon-pill>span:first-child{margin-left:0;background:#eff6e7}.hero-icon-pill>span:nth-child(2){background:#e7faee}
+.hero-icon-pill img{width:23px;height:23px;display:block}
+.hero-story h1 em.hero-underlined{position:relative;display:inline-block;font-size:1.12em;line-height:1.15;padding-bottom:5px}
+.hero-underlined:after{content:"";position:absolute;left:0;right:-5px;bottom:-2px;height:13px;border-bottom:4px solid #3269bd;border-radius:50%;transform:rotate(-2deg);opacity:.8}
+.growth-home main .hero-story .lead{font-size:17px!important;line-height:1.85!important;margin-top:30px;margin-bottom:30px;max-width:570px}
+.hero-portfolio-proof{display:flex;align-items:center;gap:17px;margin-top:30px}
+.portfolio-avatar-group{display:flex;align-items:center;flex-shrink:0;padding-left:0}
+.project-avatar{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:3px solid white;box-shadow:0 3px 8px #244b871a;margin-left:-9px;font-size:12px;font-weight:800;letter-spacing:-.03em;background:#244b87;color:white}
+.project-avatar:first-child{margin-left:0}.avatar-arise{background:#176c7b}.avatar-elura{background:#647247;color:#fff4c8}.avatar-vynk{background:#1b3a74}.avatar-more{background:#e3edff;color:#244b87;font-size:19px}
+.project-avatar:hover{transform:translateY(-3px)}
+.hero-portfolio-proof>div>a{font-size:12px;font-weight:800;color:#14213a}.hero-portfolio-proof>div>a>span{color:#244b87}
+.growth-home main .hero-portfolio-proof p{font-size:10px!important;line-height:1.7!important;margin-top:3px;color:#657389}
+.logo-platform-section{padding-top:30px;padding-bottom:50px}
+.logo-platform-section .platform-marquee{max-width:100%;margin-top:25px;padding-block:5px}
+.logo-platform-section .platform-set{gap:14px;padding-right:14px}
+.logo-platform-section .platform-logo-card{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:13px 19px;border:1px solid #e1e7f0;border-radius:17px;background:white;box-shadow:0 3px 7px #14213a08;flex-shrink:0;color:#14213a}
+.logo-platform-section .platform-logo-card>span{font-size:15px;font-weight:600;color:#14213a;letter-spacing:-.015em}
+.platform-logo-card img{width:25px;height:25px;object-fit:contain;flex-shrink:0}
+.logo-platform-section .reverse-marquee{margin-top:12px}.reverse-marquee .platform-track{animation-direction:reverse;animation-duration:38s}
+.logo-platform-section .platform-disclaimer{max-width:900px;margin-inline:auto;padding-inline:20px}
+@media(max-width:1000px){.hero-headline-row{justify-content:center}.hero-portfolio-proof{justify-content:center;text-align:left}.hero-story h1{font-size:clamp(56px,7.8vw,74px)}}
+@media(max-width:700px){
+ .hero-story h1{font-size:clamp(42px,10.8vw,62px);line-height:1.12}
+ .hero-headline-row{font-size:.83em;gap:8px;margin:7px 0 10px}
+ .hero-icon-pill{padding:5px 6px}.hero-icon-pill>span{width:29px;height:29px;border-width:2px;margin-left:-4px}.hero-icon-pill img{width:18px;height:18px}
+ .hero-underlined:after{border-width:3px;height:10px}
+ .growth-home main .hero-story .lead{font-size:16px!important;line-height:1.8!important;margin-top:26px;margin-bottom:25px}
+ .hero-portfolio-proof{gap:12px;margin-top:26px;flex-wrap:wrap}.project-avatar{width:36px;height:36px;font-size:10px;border-width:2px;margin-left:-8px}
+ .hero-portfolio-proof>div>a{font-size:11px}.growth-home main .hero-portfolio-proof p{font-size:9px!important}
+ .logo-platform-section{padding-top:18px}.logo-platform-section .platform-set{gap:10px;padding-right:10px}.logo-platform-section .platform-logo-card{padding:11px 14px;gap:9px;min-height:50px;border-radius:14px}.logo-platform-section .platform-logo-card>span{font-size:13px}.platform-logo-card img{width:22px;height:22px}
+}
+@media(max-width:359px){.hero-headline-row{font-size:.75em;gap:6px}.hero-icon-pill>span{width:25px;height:25px}.hero-icon-pill img{width:16px;height:16px}.hero-portfolio-proof{gap:9px}.hero-portfolio-proof>div>a{font-size:10px}.growth-home main .hero-portfolio-proof p{font-size:8px!important}}
+.node-icon img{width:22px;height:22px;object-fit:contain}
+.hero-whatsapp-demo{width:250px;display:block;padding:13px;right:-22px;top:-8px}
+.whatsapp-demo-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.hero-whatsapp-demo .whatsapp-demo-head strong{font-size:10px;margin:0}
+.hero-whatsapp-demo .whatsapp-demo-head small{margin-left:auto;font-size:7px;letter-spacing:0}
+.whatsapp-demo-bubble{background:#e4f8ec;border-radius:11px;padding:11px;color:#1a5032;font-size:11px;line-height:1.6}
+.whatsapp-demo-actions{display:flex;gap:6px;margin-top:8px}.whatsapp-demo-actions>a{flex:1;border:1px solid #b7e4cb;border-radius:7px;color:#17633b;font-size:9px;text-align:center;padding:8px 5px;background:white}
+.whatsapp-demo-actions>a:hover{background:#e4f8ec}.whatsapp-demo-actions>a:focus-visible{outline-color:#17633b}
+@media(max-width:700px){.node-icon img{width:17px;height:17px}.hero-whatsapp-demo{width:218px;top:-15px;padding:11px}.whatsapp-demo-bubble{font-size:10px;padding:9px}.hero-whatsapp-demo .whatsapp-demo-head strong{font-size:9px}.hero-whatsapp-demo .whatsapp-demo-head small{font-size:6px}.whatsapp-demo-actions>a{font-size:8px;padding:7px 4px}.workflow-scene{padding-top:105px}}
+/* Both platform rows continuously autoplay, including while hovered. */
+.logo-platform-section .platform-track{animation:platform-slide 48s linear infinite!important;animation-play-state:running!important}
+.logo-platform-section .reverse-marquee .platform-track{animation-direction:reverse!important;animation-duration:54s!important}
+.motion-paused .logo-platform-section .platform-track{animation-play-state:paused!important}
+.logo-platform-section .motion-toggle{display:inline-block}
+
+/* Scoped service icon and tag update. */
+.solution-card .card-symbol{flex-shrink:0}
+.solution-card .card-symbol svg{width:24px;height:24px;stroke:currentColor;stroke-width:2;fill:none}
+.solution-card .mini-tag{font-size:13px;font-weight:600;text-transform:uppercase;white-space:nowrap;line-height:1.4;letter-spacing:.03em}
+@media(max-width:700px){.solution-card .mini-tag{font-size:12px}}

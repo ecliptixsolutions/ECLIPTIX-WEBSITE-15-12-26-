@@ -1,0 +1,33 @@
+/* Shared typography only. Layout, colour, assets and behaviour stay in their existing stylesheets. */
+body{font-family:Inter,Arial,sans-serif!important;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body :is(p,li,dd,dt,a,button,input,select,textarea,label,small,summary,figcaption,time){font-family:Inter,Arial,sans-serif!important}
+body :is(h1,h2,h3,h4,h5,h6){font-family:Manrope,Arial,sans-serif!important;font-style:normal;font-weight:700;letter-spacing:-.025em}
+body main h1{font-size:60px!important;font-weight:700!important;line-height:1.15!important;letter-spacing:-.035em!important}
+body main h2{font-size:40px!important;font-weight:700!important;line-height:1.22!important;letter-spacing:-.025em!important}
+body main :is(h3,h4){font-size:23px!important;font-weight:600!important;line-height:1.35!important;letter-spacing:-.015em!important}
+body main :is(h1,h2) em{font-family:Manrope,Arial,sans-serif!important;font-style:normal!important;font-weight:700!important;font-size:1em!important;letter-spacing:inherit}
+body main :is(p,li,dd){font-size:16px!important;font-weight:400;line-height:1.75!important;letter-spacing:normal}
+body .navigation :is(a,summary,.menu-toggle){font-family:Inter,Arial,sans-serif!important;font-size:15px!important;font-weight:500!important;letter-spacing:normal!important;line-height:1.5!important}
+body :is(.button,.home-button,.stack-button,.nav-cta,.solution-filters button,.portfolio-filters button,.insight-controls button){font-family:Inter,Arial,sans-serif!important;font-size:15px!important;font-weight:600!important;line-height:1.5!important;letter-spacing:normal!important}
+body :is(.text-link,.home-text-link){font-size:15px!important;font-weight:600!important;letter-spacing:normal!important}
+body main :is(.eyebrow,.section-tag,.mini-tag,.stack-tag,.stack-kicker,.service-number,.solution-card dt,.scene-workflow-title,.scene-photo-label,.workflow-caption,.article-meta,.article-metadata,.portfolio-meta,.portfolio-tags,.capability-tags>span,.card-top,.analytics-head,.contact-methods h3,.scope-row h4,.industry-list h5,.about-principles article>span,.process-grid>div>span,.window-file,.live-label,.demo-label,.stack-project-image>span,.stack-story-visual>small){font-family:Inter,Arial,sans-serif!important;font-size:13px!important;font-weight:600!important;line-height:1.55!important;letter-spacing:.4px!important}
+body main :is(.mini-tag,.stack-tag){white-space:nowrap}
+body main :is(.service-jumps a,.portfolio-filters label,.insight-controls label,.contact-fields label,.article-sidebar a,.article-share a,.article-share button,.article-sidebar h2){font-family:Inter,Arial,sans-serif!important;font-size:13px!important;font-weight:500!important;line-height:1.6!important;letter-spacing:.3px!important}
+body main .article-sidebar h2{font-size:13px!important;font-weight:600!important}
+body main :is(.scene-node strong,.flow-node strong){font-family:Inter,Arial,sans-serif!important;font-size:14px!important;font-weight:600!important;line-height:1.5!important;letter-spacing:normal!important}
+body main :is(small,figcaption,time,.filter-status,.portfolio-count,.insight-count,.contact-status,.service-hero-caption,.service-motion-control,.breadcrumbs,.chart-axis,.window-bar){font-family:Inter,Arial,sans-serif!important;font-size:13px!important;line-height:1.6!important;letter-spacing:normal!important}
+body main .floating-note :is(strong,small),body main .service-scene-note :is(strong,small){font-family:Inter,Arial,sans-serif!important;font-size:12px!important;line-height:1.5!important;letter-spacing:normal!important}
+body main .hero-headline-row{font-size:.86em!important}
+body main .article-content :is(p,li){font-size:16px!important;line-height:1.85!important}
+body footer :is(a,p,small,address){font-family:Inter,Arial,sans-serif!important;font-size:14px!important;font-weight:400!important;line-height:1.8!important;letter-spacing:normal!important}
+body footer h2{font-family:Inter,Arial,sans-serif!important;font-size:13px!important;font-weight:600!important;letter-spacing:.4px!important;line-height:1.6!important}
+@media(max-width:700px){
+ body main h1{font-size:36px!important;line-height:1.18!important}
+ body main h2{font-size:28px!important;line-height:1.25!important}
+ body main :is(h3,h4){font-size:20px!important;line-height:1.4!important}
+ body main :is(p,li,dd),body main .article-content :is(p,li){font-size:15px!important;line-height:1.75!important}
+ body .navigation :is(a,summary,.menu-toggle){font-size:14px!important}
+ body :is(.button,.home-button,.stack-button,.nav-cta,.text-link,.home-text-link,.solution-filters button,.portfolio-filters button,.insight-controls button){font-size:14px!important}
+ body main :is(.eyebrow,.section-tag,.mini-tag,.stack-tag,.stack-kicker,.service-number,.solution-card dt,.scene-workflow-title,.scene-photo-label,.workflow-caption,.article-meta,.article-metadata,.portfolio-meta,.portfolio-tags,.capability-tags>span,.analytics-head,.contact-methods h3,.scope-row h4,.industry-list h5,.about-principles article>span,.process-grid>div>span,.window-file,.live-label,.demo-label,.stack-project-image>span,.stack-story-visual>small){font-size:12px!important;letter-spacing:.3px!important}
+ body footer :is(a,p,small,address){font-size:13px!important}
+}

@@ -1,0 +1,46 @@
+/* Shared readability settings, loaded after each page's design styles. */
+body{font-size:18px}
+main p:not(.eyebrow),main li{font-size:18px!important;line-height:1.8!important}
+main .eyebrow{font-size:13px!important;line-height:1.6}
+.button,.text-link,.nav-cta{font-size:16px!important}
+.navigation #nav-links{font-size:16px!important;gap:8px!important}
+.navigation .nav-cta{padding-inline:18px}
+.navigation .nav-cta span{margin-left:12px}
+.navigation #nav-links>a{white-space:nowrap;line-height:1.5}
+.navigation .logo{flex:0 0 150px}
+.navigation .logo img{width:150px!important}
+.navigation{height:96px}
+.menu-toggle{font-size:16px!important}
+header nav>a,header nav button{font-size:16px!important}
+.article-content{font-size:20px!important}
+main .article-content p,main .article-content li{font-size:20px!important;line-height:1.9!important}
+.article-sidebar a{font-size:15px!important}
+.article-metadata,.article-meta,.portfolio-meta,.portfolio-tags,.insight-card time{font-size:14px!important}
+.service-jumps a{font-size:14px!important;padding:10px 14px}
+.scope-row h4,.industry-list h5{font-size:13px!important}
+.contact-fields label,.contact-consent{font-size:16px!important}
+.contact-fields small{font-size:14px!important;line-height:1.6}
+input:not([type=checkbox]),select,textarea{font-size:16px!important}
+main button{font-size:16px!important}
+.contact-methods a{font-size:19px!important}
+.contact-methods address{font-size:18px!important}
+.contact-methods small{font-size:15px!important}
+.footer-top>div>a:not(.logo),.footer-top p{font-size:16px!important}
+.footer-top h2{font-size:13px!important}
+.footer-bottom{font-size:15px!important}
+.footer-bottom>small{font-size:14px!important}
+@media(max-width:1439px){
+ .navigation{height:84px}
+ .menu-toggle{display:inline-flex!important;align-items:center;gap:14px;background:transparent;color:var(--paper);border:1px solid var(--line);padding:8px 14px}
+ .navigation #nav-links{display:none!important;position:absolute;top:84px;left:0;right:0;background:var(--night);padding:24px;flex-direction:column;align-items:stretch;gap:8px!important;border-bottom:1px solid var(--line);max-height:calc(100dvh - 100px);overflow:auto}
+ .navigation #nav-links.open{display:flex!important}
+ .navigation #nav-links>a{font-size:18px!important;padding-block:7px}
+}
+@media(min-width:1440px){.navigation #nav-links{display:flex!important}.menu-toggle{display:none!important}}
+@media(max-width:700px){
+ body{font-size:17px}
+ main p:not(.eyebrow),main li{font-size:17px!important}
+ .article-content,main .article-content p,main .article-content li{font-size:19px!important}
+ .article-meta,.portfolio-meta{flex-wrap:wrap}
+ .section-heading{overflow-wrap:anywhere}
+}
