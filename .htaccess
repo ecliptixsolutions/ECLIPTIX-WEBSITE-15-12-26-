@@ -1,6 +1,15 @@
 Options -MultiViews
 DirectoryIndex index.html
 RewriteEngine On
+# Private editorial sources and verification files are never public content.
+RewriteRule ^(?:content|tools|verification|backups)(?:/|$) - [F,L]
+# Canonical production hostname; localhost and preview hosts remain unaffected.
+RewriteCond %{HTTP_HOST} ^ecliptixsolutions\.com$ [NC]
+RewriteRule ^ https://www.ecliptixsolutions.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\.ecliptixsolutions\.com$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://www.ecliptixsolutions.com%{REQUEST_URI} [R=301,L]
 # Retired talent pages point to the technology overview.
 RewriteRule ^(?:hire-developers|hire)(?:/.*)?$ /technology-solutions/ [R=301,L]
 RewriteCond %{REQUEST_FILENAME} !-f

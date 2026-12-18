@@ -1,0 +1,10 @@
+/* Scoped additions retain the current site design. */
+.blog-pagination{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.blog-pagination[hidden]{display:none}
+.blog-pagination a{display:grid;place-items:center;min-width:44px;min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:24px;color:inherit}
+.blog-pagination a[aria-current="page"]{background:#244b87;color:#fff;border-color:#244b87}
+.blog-growth .insight-card .article-image img{height:auto;aspect-ratio:16/9;object-fit:cover}
+.blog-growth .insight-controls input,.blog-growth .insight-controls select{min-height:46px}
+.blog-growth .insight-card{display:flex;flex-direction:column}
+.blog-growth .insight-card .text-link{align-self:flex-start;margin-top:auto}
+.blog-growth .insight-controls input{min-width:0}

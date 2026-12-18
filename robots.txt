@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
-Sitemap: https://ecliptixsolutions.com/sitemap.xml
+Disallow: /content/
+Disallow: /tools/
+Disallow: /verification/
+Disallow: /backups/
+Sitemap: https://www.ecliptixsolutions.com/sitemap.xml

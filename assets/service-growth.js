@@ -12,7 +12,7 @@ if (!serviceMotion.matches && 'IntersectionObserver' in window) {
   document.body.classList.add('service-motion-ready');
 }
 const servicePause = document.querySelector('.motion-toggle');
-servicePause.addEventListener('click', () => {
+servicePause?.addEventListener('click', () => {
   const paused = document.body.classList.toggle('motion-paused');
   servicePause.setAttribute('aria-pressed', String(paused));
   servicePause.textContent = paused ? 'Resume animations' : 'Pause animations';
